@@ -139,7 +139,9 @@ L'EFSA estime que jusqu'à 5 g d'EPA et de DHA par jour en complément ne posent
 
 Je distribue les produits Forever : gardez cet intérêt en tête en lisant ce qui suit. [Forever Arctic Sea](/produits/forever-arctic-sea/) associe des huiles de poisson et de calamar, riches en EPA et en DHA, à de l'huile d'olive vierge extra, avec de la vitamine E comme antioxydant. Forever conseille 6 capsules par jour, en trois prises pendant les repas : une boîte de 120 capsules dure 20 jours, soit environ 2,28 € par jour.
 
-Deux réserves. Forever ne publie pas en ligne la teneur en EPA et en DHA par capsule : lisez-la sur la boîte avant de comparer. Et la marque déconseille Arctic Sea aux femmes enceintes et allaitantes. Le produit contient du poisson et du calamar (mollusque).
+D'après l'étiquette, ces 6 capsules apportent **600 mg d'EPA et 600 mg de DHA**, soit 1 200 mg par jour : plus que les 500 mg conseillés par l'ANSES, et au-dessus du seuil de 250 mg des allégations sur le cœur, le cerveau et la vision. Rapporté au prix, cela fait environ 1,90 € par gramme d'EPA et de DHA, un chiffre utile pour comparer avec d'autres marques.
+
+Une réserve : la marque déconseille Arctic Sea aux femmes enceintes et allaitantes. Le produit contient du poisson et du calamar (mollusque).
 
 Si vous mangez du poisson gras chaque semaine, vous n'en avez pas besoin. Si vous en mangez rarement, il fait partie des options, à côté de votre médecin et de votre pharmacien.
 
