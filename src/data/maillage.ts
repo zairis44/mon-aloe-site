@@ -178,6 +178,7 @@ export const ASSOCIATIONS: Record<string, Association[]> = {
     ['aloe-gelly-forever-gel-apaisant', 'Un gel plus léger, à base d’aloe vera'],
     ['forever-aloe-msm-gel', 'Un autre gel multi-usages de la gamme'],
     ['forever-logic-aloe-gel-hydratant', 'Un soin hydratant pour le visage'],
+    ['forever-soin-hydratant-intense', 'Une crème visage riche pour les peaux sèches'],
   ],
   'forever-aloe-first': [
     ['aloe-gelly-forever-gel-apaisant', 'Le gel, pour une zone précise'],
@@ -223,6 +224,7 @@ export const ASSOCIATIONS: Record<string, Association[]> = {
     ['forever-logic-aloe-gel-nettoyant', 'Le début de la routine Logic'],
     ['forever-logic-aloe-essence-tonifiante', 'L’étape qui précède dans la routine Logic'],
     ['aloe-gelly-forever-gel-apaisant', 'Un gel d’aloe vera pur à 84 %'],
+    ['forever-soin-hydratant-intense', 'Une crème plus riche si votre peau est sèche'],
   ],
   'forever-bakuchiol': [
     ['forever-vitamin-c', 'Le sérum du matin, complémentaire du bakuchiol'],
@@ -259,6 +261,12 @@ export const ASSOCIATIONS: Record<string, Association[]> = {
     ['forever-logic-aloe-gel-nettoyant', 'Le nettoyant à utiliser avant le sérum'],
     ['forever-logic-aloe-gel-hydratant', 'Un soin hydratant à appliquer ensuite'],
   ],
+  'forever-soin-hydratant-intense': [
+    ['forever-logic-aloe-gel-nettoyant', 'Le nettoyant à utiliser avant la crème'],
+    ['forever-bakuchiol', 'Le sérum du soir, à appliquer avant la crème'],
+    ['forever-creme-contour-des-yeux', 'Le soin dédié au contour de l’œil'],
+    ['forever-logic-aloe-gel-hydratant', 'Un hydratant plus léger pour les peaux mixtes'],
+  ],
   'forever-marine-collagen': [
     ['forever-logic-aloe-gel-hydratant', 'Un soin hydratant pour le visage'],
     ['forever-logic-aloe-essence-tonifiante', 'Un autre produit de la gamme beauté'],
@@ -286,6 +294,7 @@ export const LIBELLES: Record<string, string> = {
   'forever-nutra-q10': 'Forever Nutra Q10',
   'forever-active-ha': 'Forever Active HA',
   'forever-creme-contour-des-yeux': 'Crème Contour des Yeux',
+  'forever-soin-hydratant-intense': 'Soin Hydratant Intense',
   'forever-kids': 'Forever Kids',
   'forever-infusion-fleur-aloes': 'Infusion Fleur d’Aloès',
   'forever-aloe-scrub': 'Aloe Scrub',
@@ -343,6 +352,7 @@ export const GUIDES_CATEGORIE: Record<string, string[]> = {
     'aloe-vera-cheveux-cuir-chevelu-bienfaits',
   ],
   'nutrition': [
+    'omega-3-bienfaits-besoins-sources',
     'aloe-vera-systeme-immunitaire-defenses-naturelles',
     'aloe-vera-stress-sommeil-naturel',
   ],
