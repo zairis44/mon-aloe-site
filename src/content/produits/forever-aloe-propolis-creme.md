@@ -46,7 +46,7 @@ La formule contient un parfum. Si vous préférez un soin sans parfum, l'[Aloe V
 
 ## Pour qui
 
-Pour vous si vous avez la peau sèche, rugueuse ou qui tiraille, et que les crèmes légères ne suffisent plus. Elle s'utilise sur le visage, le cou, les mains et les zones rugueuses du corps.
+Pour vous si vous avez la peau sèche, rugueuse ou qui tiraille, et que les crèmes légères ne suffisent plus. Elle s'utilise sur le visage, le cou, les mains et les zones rugueuses du corps. Pour le visage seul, le [Soin Hydratant Intense](/produits/forever-soin-hydratant-intense/) est une crème visage dédiée aux peaux sèches, avec des céramides.
 
 Elle n'est pas pour vous si vous êtes allergique aux produits de la ruche, à la lanoline ou à un parfum. Sur une peau grasse ou à tendance acnéique, elle sera trop riche pour tout le visage : gardez-la pour les mains et le corps.
 

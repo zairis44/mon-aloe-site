@@ -38,7 +38,7 @@ L'EPA et le DHA contribuent à une fonction cardiaque normale, et le DHA au fonc
 
 ## Pour qui
 
-Pour les personnes qui mangent rarement des poissons gras et veulent compléter leurs apports en oméga-3. Si vous mangez du poisson gras une à deux fois par semaine, ce complément est souvent superflu.
+Pour les personnes qui mangent rarement des poissons gras et veulent compléter leurs apports en oméga-3. Si vous mangez du poisson gras une à deux fois par semaine, ce complément est souvent superflu. Pour savoir combien d'oméga-3 il vous faut et où les trouver dans l'assiette, lisez mon guide [oméga-3 : bienfaits, besoins et sources](/blog/omega-3-bienfaits-besoins-sources/).
 
 ## Comment le prendre
 

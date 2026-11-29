@@ -3,7 +3,7 @@ name: "Soin Hydratant Intense Forever : crème visage riche pour peau sèche"
 reference: "651"
 slug: "forever-soin-hydratant-intense"
 price: 43.51
-image: ""
+image: "/images/produits/forever-soin-hydratant-intense.webp"
 images: []
 category: "cremes-et-gels"
 description: "Une crème visage riche, matin et soir, pour les peaux sèches à très sèches. Gel d'aloe vera en premier ingrédient, huiles de macadamia et de tournesol, céramides, acide hyaluronique et un peptide. Pot de 71 g. Réf. 651."

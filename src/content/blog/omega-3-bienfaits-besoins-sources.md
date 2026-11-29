@@ -5,6 +5,8 @@ description: "Oméga-3 EPA, DHA et ALA : bienfaits reconnus, dose par jour selon
 pubDate: 2026-11-29
 author: "Rafael Avenard"
 category: "bien-etre"
+image: "/images/blog/omega-3-bienfaits-besoins-sources.webp"
+imageAlt: "Capsules d'oméga-3 dorées posées sur des socles ronds verts"
 tags:
   - "oméga-3"
   - "oméga-3 bienfaits"

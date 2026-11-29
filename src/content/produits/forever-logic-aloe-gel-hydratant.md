@@ -64,6 +64,8 @@ La **Routine 3 Temps Logic** (réf. 673) regroupe les 3 produits à prix avantag
 - Personnes souhaitant **unifier leur teint** et affiner le grain de peau
 - Routine **matin + soir** pour tous âges
 
+Peau sèche à très sèche ? Ce gel risque de ne pas suffire : préférez le [Soin Hydratant Intense](/produits/forever-soin-hydratant-intense/), une crème plus riche.
+
 > **Contenance** : 59 ml — 94 % d'ingrédients d'origine naturelle — Vegan — Cruelty-free — Certifié IASC
 
 ---

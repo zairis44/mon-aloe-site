@@ -3,6 +3,7 @@ title: "Crème à l'aloe vera : laquelle choisir selon votre peau ?"
 seoTitle: "Crème aloe vera : laquelle choisir ?"
 description: "Gel, crème, lait ou brume à l'aloe vera : lire la teneur, repérer le parfum, choisir la texture selon votre peau. Comparatif de la gamme Forever."
 pubDate: 2026-11-20
+updatedDate: 2026-11-29
 author: "Rafael Avenard"
 category: "beaute"
 image: "/images/blog/creme-aloe-vera-laquelle-choisir.webp"
@@ -76,6 +77,7 @@ Plus la texture est riche, moins elle contient d'aloe vera en proportion : la pl
 | [Aloe Moisturizing Lotion](/produits/forever-aloe-moisturizing-lotion/) | Crème fluide | 36 % | Oui | Peau normale, visage et corps, base de maquillage | 24,40 € (118 ml) |
 | [Aloe Body Lotion](/produits/forever-aloe-body-lotion/) | Lait corps | 37,7 % | Oui | Corps entier, après la douche | 28,08 € (236 ml) |
 | [Aloe Propolis Crème](/produits/forever-aloe-propolis-creme/) | Crème riche | 1er ingrédient | Oui | Peau sèche qui tiraille, mains, coudes | 32,50 € (113 g) |
+| [Soin Hydratant Intense](/produits/forever-soin-hydratant-intense/) | Crème visage riche | 1er ingrédient | Oui | Visage sec à très sec, céramides | 43,51 € (71 g) |
 
 Prix de la boutique Forever en novembre 2026. L'Aloe Moisturizing Lotion vient de sortir avec un nouveau packaging : c'est l'ancienne Crème Visage et Corps Aloès.
 
@@ -85,7 +87,7 @@ Prix de la boutique Forever en novembre 2026. L'Aloe Moisturizing Lotion vient d
 
 **Peau normale.** L'Aloe Moisturizing Lotion sur le visage et les mains, et le Gelly pour l'été.
 
-**Peau sèche.** La Propolis Crème le soir et sur les zones qui tiraillent, l'Aloe Moisturizing Lotion le matin sous le maquillage.
+**Peau sèche.** Sur le visage, le [Soin Hydratant Intense](/produits/forever-soin-hydratant-intense/), une crème riche aux céramides, matin et soir. Gardez la Propolis Crème pour les zones qui tiraillent : mains, coudes, talons.
 
 **Peau sensible ou réactive.** Les formules sans parfum : le Gelly et l'Aloe First. Testez sur le pli du coude avant d'appliquer sur le visage.
 

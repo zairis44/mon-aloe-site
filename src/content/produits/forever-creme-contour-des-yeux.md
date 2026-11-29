@@ -67,7 +67,7 @@ Matin et soir, après le nettoyage (avec le [gel nettoyant Logic](/produits/fore
 1. Prélevez l'équivalent d'un grain de riz pour les deux yeux.
 2. Déposez-le par petites touches sur l'os orbital, sous l'œil et au coin externe.
 3. Tapotez du bout de l'annulaire, le doigt qui appuie le moins, sans frotter.
-4. Appliquez ensuite votre sérum et votre crème sur le reste du visage, en évitant le contour de l'œil.
+4. Appliquez ensuite votre sérum et votre crème sur le reste du visage (le [Soin Hydratant Intense](/produits/forever-soin-hydratant-intense/) si votre peau est sèche), en évitant le contour de l'œil.
 
 Le matin, elle se combine bien avec le sérum [Forever Vitamin C](/produits/forever-vitamin-c/) ; le soir, avec le [Forever Bakuchiol](/produits/forever-bakuchiol/). Pour une routine complète, lisez mon guide [aloe vera pour le visage](/blog/aloe-vera-visage/).
 

@@ -96,7 +96,7 @@ Le bakuchiol n'est pas un rétinoïde, et c'est souvent ce qui le fait conseille
 ## Comment utiliser le bakuchiol
 
 - **Moment** : le soir, ou matin et soir. Il est réputé stable à la lumière, mais la protection solaire du matin reste indispensable.
-- **Dose** : quelques gouttes ou une à deux pressions sur le visage propre, puis votre crème hydratante.
+- **Dose** : quelques gouttes ou une à deux pressions sur le visage propre, puis votre crème hydratante (le [Soin Hydratant Intense](/produits/forever-soin-hydratant-intense/) si votre peau est sèche).
 - **Avec la vitamine C** : un duo courant, vitamine C le matin, bakuchiol le soir.
 - **Peau sensible** : testez d'abord sur le pli du coude pendant 24 h, puis commencez un soir sur deux.
 - **Patience** : jugez le résultat après 8 à 12 semaines.
