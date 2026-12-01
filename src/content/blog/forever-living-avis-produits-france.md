@@ -154,7 +154,7 @@ Les produits restent par ailleurs couverts par les garanties légales de deux an
 
 **Faut-il devenir distributeur pour acheter ?** Non. Vous pouvez acheter en tant que client sans aucun engagement ni abonnement. Si la distribution vous intéresse en revanche, tout est détaillé sur la page [devenir distributeur Forever Living](/devenir-distributeur-forever-living/).
 
-**Où acheter les produits Forever Living en France ?** Via la boutique officielle ci-dessous avec livraison 48–72h, ou en contactant Rafael directement au 06 77 35 22 26.
+**Où acheter les produits Forever Living en France ?** Via la boutique officielle ci-dessous avec livraison 48–72h, ou en contactant Rafael directement au 06 77 35 22 26. Pour passer votre première commande sans vous tromper, suivez le guide pour [commander Forever en ligne](/commander/), étape par étape avec les frais de livraison.
 
 <div class="not-prose my-8 rounded-2xl bg-aloe-50 border border-aloe-100 p-8 text-center">
   <p class="text-lg font-semibold text-aloe-900 mb-2">Prêt à commander ?</p>

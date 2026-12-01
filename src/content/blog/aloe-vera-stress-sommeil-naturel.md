@@ -3,7 +3,7 @@ title: "Aloe vera et stress : quelle place dans une routine plus sereine ?"
 seoTitle: "Aloe vera stress : sommeil et sérénité"
 description: "Stress, sommeil agité, fatigue : ce que l'aloe vera Forever peut apporter à votre routine, ce qu'il n'apporte pas, et une routine concrète pour mieux dormir."
 pubDate: 2026-03-26
-updatedDate: 2026-11-13
+updatedDate: 2026-12-01
 author: "Rafael Avenard"
 category: "bien-etre"
 tags:
@@ -44,6 +44,12 @@ Ce que le gel d'aloe vera Forever apporte de façon significative, c'est de la v
 ### Un rituel du matin
 
 Un verre de pulpe pris chaque matin à jeun, c'est d'abord un geste régulier, au calme, avant que la journée commence. Beaucoup de personnes y tiennent pour ça : un repère simple dans des journées qui en manquent.
+
+### Peut-on boire de l'aloe vera avant de dormir ?
+
+Oui, rien ne l'interdit, mais le soir n'est pas le moment le plus pratique. La dose reste de 60 à 90 ml par jour au total, prise de préférence avant un repas : le matin à jeun, ou en deuxième prise avant le dîner. Un verre bu juste avant de vous coucher risque surtout de vous réveiller la nuit pour aller aux toilettes.
+
+N'en attendez pas d'effet sur l'endormissement : la pulpe d'aloe vera n'est pas un somnifère. Pour le soir, misez plutôt sur les habitudes décrites plus bas, comme un dîner léger et des écrans éteints une heure avant le coucher.
 
 ### Le ventre et le stress
 
