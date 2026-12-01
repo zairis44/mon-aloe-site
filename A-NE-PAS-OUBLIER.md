@@ -1,5 +1,23 @@
 # Esprit Aloé — À ne pas oublier
-*Mise à jour : 29 novembre 2026 (lot AZ, article oméga-3 et fiche Soin Hydratant Intense)*
+*Mise à jour : 1er décembre 2026 (lot BA, bilan anticipé, dégel, analyse Semrush)*
+
+## Lot BA du 1er décembre 2026 — bilan anticipé, dégel des pages, analyse Semrush
+
+- **Bilan anticipé** (données GSC au 28/11) : site ×3 en impressions (72 → 218/j), ×4 en clics (0,8 → 3,4/j), 96/116 pages indexées. Distributeur 44 pos. 8,5 (3,6 sur « forever »). Catalogue pos. 4,5 sur « catalogue forever 2026 » mais 0 clic sur 86 affichages. **Toutes les pages dégelées le 01/12** (`frozenPages` vidé dans espritaloe-seo, repo passé en **privé** par Rafael).
+- **Modifié** (commits f4dd939, 733bbbd, 8082ad8) :
+  - `/catalogue-forever/` : title « Catalogue Forever 2026 : à feuilleter + liste des prix France » + meta avec MYFOREVER.
+  - Lot R : FAQ de la page avis reformulée (« Y a-t-il un risque à utiliser les produits Forever ? ») ; l'article danger reste seule cible exacte de « les produits forever sont-ils dangereux ». **Si les clics sur cette requête baissent, revenir en arrière.**
+  - Avis C9 : liens depuis le guide C9 (texte + articles liés), la page avis, le journal.
+  - Accueil : title « Forever Living Products France : distributeur indépendant » (validé par Rafael), « commande » laissé à /commander/.
+  - Fiche Aloe Gelly : section « Aloe Vera Gelly sur les cheveux » renforcée (ancre `#aloe-vera-gelly-sur-les-cheveux`), cible « aloe vera gelly cheveux » 2 900/mois (pos. 44). Liens depuis les articles Gelly et cheveux.
+  - Réponses directes : « avant ou après les repas » (comment-boire-pulpe), « boire aloe vera avant de dormir » (stress/sommeil). Page avis → /commander/ (ancre « commander Forever en ligne »).
+- **Analyse Semrush** : doc projet `claude/analyse-semrush-2026-12-01.md` (top 10 « Acheter Forever », veille aloeprevention/myaloe/aloeforeverfans, volumes Suggest).
+- **Indexation demandée le 01/12** : catalogue, page avis, guide C9, article Freedom, F15 débutant vanille, Forever Therm, fiche Gelly, accueil, article Gelly.
+- **À faire le 02/12** :
+  - Indexation : comment-boire-pulpe, stress/sommeil, article cheveux, puis les « explorées non indexées » depuis juin (DX4, Recettes C9, Argi+, Lite Ultra vanille, Marine Collagen, Aloe Propolis Crème, Aloe Mango, 4-pack, Bright Toothgel, Mini Argi).
+  - FAQ « My Forever : où se connecter à son compte client Forever ? » sur /commander/ (lien vers la connexion officielle, rester clairement indépendant).
+  - Aloe Propolis Crème : enrichir la fiche (non indexée ; groupe de requêtes qui fait le trafic d'aloeprevention).
+- **Bilan programmé le 9/12** : sa consigne n'a pas pu être modifiée. Lui demander de mesurer aussi les changements du 01/12, et accepter l'accès au repo espritaloe-seo (privé).
 
 ## Lot AZ du 29 novembre 2026 — article « Oméga-3 » et fiche Soin Hydratant Intense
 
