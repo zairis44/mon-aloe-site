@@ -3,7 +3,7 @@ title: "Programme C9 Forever : le guide complet de la cure détox 9 jours"
 seoTitle: "Programme C9 Forever : guide de la cure détox"
 description: "Programme C9 Forever : contenu du coffret, déroulement des 9 jours, résultats attendus et conseils pour réussir votre cure détox aloe vera."
 pubDate: 2026-05-15
-updatedDate: 2026-11-13
+updatedDate: 2026-12-01
 author: "Rafael Avenard"
 category: "programmes-detox"
 tags:
@@ -20,6 +20,8 @@ produitsLies:
   - slug: "forever-pulpe-daloe-vera"
     nom: "Forever Aloe Vera Gel"
 articlesLies:
+  - slug: "c9-forever-avis"
+    titre: "C9 Forever avis : les critiques sont-elles fondées ?"
   - slug: "perdre-du-poids-naturellement-forever-programmes-minceur"
     titre: "Perdre du poids avec Forever : C9 ou DX4 ?"
   - slug: "aloe-vera-digestion-bienfaits"
@@ -86,6 +88,8 @@ Les résultats varient selon les personnes, leur point de départ et leur niveau
 - **Un nouveau rapport à l'alimentation** — le C9 remet les compteurs à zéro
 
 Les résultats les plus durables s'obtiennent quand le C9 sert de point de départ à un changement d'habitudes alimentaires.
+
+Les critiques reviennent aussi : effet yo-yo, faim des premiers jours, prix. Je les examine une par une, avec mes propres chiffres, dans [mon avis sur le C9 Forever](/blog/c9-forever-avis/).
 
 ## Nos conseils pour réussir votre C9
 
