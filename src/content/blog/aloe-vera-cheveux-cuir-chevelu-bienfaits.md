@@ -3,7 +3,7 @@ title: "Aloe vera pour les cheveux : bienfaits, application et produits Forever"
 seoTitle: "Aloe vera cheveux : bienfaits et soins Forever"
 description: "Chute de cheveux, cuir chevelu irrité, pointes sèches : comment l'aloe vera agit sur la santé capillaire et quels produits Forever utiliser."
 pubDate: 2026-04-05
-updatedDate: 2026-11-13
+updatedDate: 2026-12-01
 author: "Rafael Avenard"
 category: "beaute"
 tags:
@@ -65,7 +65,7 @@ Sa texture légère hydrate les cuirs chevelus secs sans graisser les cuirs chev
 
 ### En soin du cuir chevelu : Aloe Vera Gelly
 
-Le **[Aloe Vera Gelly](/produits/aloe-gelly-forever-gel-apaisant/)** à 84 % d'aloe vera pur est le soin de base pour le cuir chevelu irrité. Appliquez-le directement sur le cuir chevelu sec ou légèrement humide, massez doucement pendant 5 minutes, laissez poser 15 à 20 minutes, puis rincez. La régularité (1 à 2 fois par semaine) est clé pour des résultats durables. Le même tube sert aussi sur la peau : voyez les [autres utilisations de l'Aloe Vera Gelly](/blog/aloe-vera-gelly-utilisation/).
+Le **[Aloe Vera Gelly](/produits/aloe-gelly-forever-gel-apaisant/)** à 84 % d'aloe vera pur est le soin de base pour le cuir chevelu irrité. Appliquez-le directement sur le cuir chevelu sec ou légèrement humide, massez doucement pendant 5 minutes, laissez poser 15 à 20 minutes, puis rincez. La régularité (1 à 2 fois par semaine) est clé pour des résultats durables. Le même tube sert aussi sur la peau : voyez les [autres utilisations de l'Aloe Vera Gelly](/blog/aloe-vera-gelly-utilisation/). Pour l'utiliser en gel coiffant sans rinçage et doser selon vos cheveux, suivez le mode d'emploi [Aloe Vera Gelly sur les cheveux](/produits/aloe-gelly-forever-gel-apaisant/#aloe-vera-gelly-sur-les-cheveux).
 
 ### Pour le nettoyage quotidien : Forever Aloe Liquid Soap
 

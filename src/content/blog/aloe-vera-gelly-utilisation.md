@@ -1,8 +1,9 @@
 ---
 title: "Aloe Vera Gelly : comment l'utiliser ? 8 usages au quotidien"
-seoTitle: "Aloe Vera Gelly : utilisation et 8 usages pratiques"
-description: "Soleil, rasage, piqûres, mains sèches, cuir chevelu : 8 façons d'utiliser l'Aloe Vera Gelly Forever, la bonne quantité et les précautions à connaître."
+seoTitle: "Aloe Vera Gelly : utilisation sur la peau et les cheveux"
+description: "Soleil, rasage, piqûres, mains sèches, cheveux : 8 façons d'utiliser l'Aloe Vera Gelly Forever, la bonne quantité et les précautions à connaître."
 pubDate: 2026-11-14
+updatedDate: 2026-12-01
 author: "Rafael Avenard"
 category: "beaute"
 image: "/images/blog/aloe-vera-gelly-utilisation.webp"
@@ -44,7 +45,7 @@ articlesLies:
 draft: false
 ---
 
-L'Aloe Vera Gelly s'applique en couche fine sur une peau propre, autant de fois que nécessaire. Vous pouvez l'utiliser dans huit situations courantes : après le soleil, après le rasage ou l'épilation, sur une piqûre d'insecte, sous votre crème de jour, en masque express, sur les mains sèches, sur le cuir chevelu et après le sport.
+L'Aloe Vera Gelly s'applique en couche fine sur une peau propre, autant de fois que nécessaire. Vous pouvez l'utiliser dans huit situations courantes : après le soleil, après le rasage ou l'épilation, sur une piqûre d'insecte, sous votre crème de jour, en masque express, sur les mains sèches, sur le cuir chevelu et les cheveux, et après le sport.
 
 Je conseille ce tube depuis que je suis distributeur Forever, en 2016, et il fait partie des six produits que je recommande le plus. Ce guide reprend chaque usage, la bonne quantité et les précautions.
 
@@ -84,9 +85,9 @@ Après le jardinage, le bricolage ou une journée d'hiver, massez une petite qua
 
 Sur une peau très sèche, le gel seul ne suffit pas toujours. Appliquez le Gelly en premier, puis la [crème Aloe Propolis](/produits/forever-aloe-propolis-creme/) par-dessus : sa texture plus riche garde l'hydratation en place pendant la nuit.
 
-### 7. Sur le cuir chevelu sec
+### 7. Sur le cuir chevelu et les cheveux
 
-Massez une noisette de gel sur le cuir chevelu, laissez poser 10 à 15 minutes, puis rincez à l'eau tiède avant votre shampoing. Rincez bien : le gel laissé en place alourdit les cheveux. Notre article sur l'[aloe vera pour les cheveux](/blog/aloe-vera-cheveux-cuir-chevelu-bienfaits/) détaille une routine par type de cheveux.
+Massez une noisette de gel sur le cuir chevelu, laissez poser 10 à 15 minutes, puis rincez à l'eau tiède avant votre shampoing. Rincez bien : le gel laissé sur les racines les alourdit. Sur les longueurs, une petite quantité peut rester sans rinçage, en gel coiffant léger. Les quantités selon votre type de cheveux sont détaillées dans le mode d'emploi [Aloe Vera Gelly sur les cheveux](/produits/aloe-gelly-forever-gel-apaisant/#aloe-vera-gelly-sur-les-cheveux). Notre article sur l'[aloe vera pour les cheveux](/blog/aloe-vera-cheveux-cuir-chevelu-bienfaits/) détaille une routine par type de cheveux.
 
 ### 8. Après le sport, sur les zones de frottement
 

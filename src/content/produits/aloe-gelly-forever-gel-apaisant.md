@@ -17,7 +17,7 @@ faq:
   - question: "Que contient l'Aloe Vera Gelly ?"
     reponse: "Environ 84 % de gel d'aloe vera stabilisé (Aloe barbadensis), de l'eau, de la glycérine, un épaississant (carbomer) qui lui donne sa texture de gel, de l'allantoïne, des vitamines C et E et des conservateurs. Il ne contient ni parfum ni alcool. Ce n'est donc pas de l'aloe vera pur à 100 % : un gel qui se garde des mois dans un tube a besoin d'un épaississant et de conservateurs. Le produit porte la certification IASC."
   - question: "Comment utiliser l'Aloe Vera Gelly sur les cheveux ?"
-    reponse: "De trois façons. En masque avant le shampoing : une noix de gel sur le cuir chevelu et les longueurs, 10 à 15 minutes de pose, puis rinçage. En gel coiffant léger : une petite noisette sur cheveux humides pour discipliner les frisottis ou dessiner les boucles. En masque de nuit sur les longueurs sèches, que vous humidifiez ou rincez le lendemain. Dosez peu sur les cheveux fins, que le gel alourdit vite."
+    reponse: "Principalement de trois façons. En masque avant le shampoing : une noix de gel sur le cuir chevelu et les longueurs, 10 à 15 minutes de pose, puis rinçage. En gel coiffant léger : une petite noisette sur cheveux humides pour discipliner les frisottis ou dessiner les boucles. En masque de nuit sur les longueurs sèches, que vous humidifiez ou rincez le lendemain. Dosez peu sur les cheveux fins, que le gel alourdit vite."
   - question: "L'Aloe Vera Gelly fait-il pousser les cheveux ?"
     reponse: "Non. C'est un cosmétique : il hydrate le cuir chevelu et la fibre, et rend les cheveux plus faciles à coiffer. Il n'agit pas sur la pousse ni sur la chute. Si vous perdez vos cheveux, parlez-en à votre médecin ou à un dermatologue : une chute a souvent une cause à identifier (carence, hormones, stress)."
   - question: "Peut-on l'utiliser après un coup de soleil ?"
@@ -55,13 +55,25 @@ Il ne remplace pas un soin médical : pour une brûlure, une plaie, une piqûre 
 
 Appliquez une couche fine sur peau propre, là où elle en a besoin, jusqu'à 3 ou 4 fois par jour. Rangé au réfrigérateur, il apporte une vraie sensation de fraîcheur après une journée au soleil. Il sert aussi de base hydratante sous une crème plus riche. Rasage, mains sèches, après le sport : je détaille [les 8 façons d'utiliser l'Aloe Vera Gelly](/blog/aloe-vera-gelly-utilisation/), avec la bonne quantité pour chaque usage.
 
-## Aloe Vera Gelly sur les cheveux : 3 façons de l'utiliser
+## Aloe Vera Gelly sur les cheveux
+
+Le Gelly s'utilise sur le cuir chevelu comme sur les longueurs, de quatre façons. Le résultat dépend surtout de la quantité.
 
 **En masque avant le shampoing.** Massez une noix de gel sur le cuir chevelu sec et sur les longueurs, laissez poser 10 à 15 minutes, puis lavez comme d'habitude. Vos cheveux sortent plus souples et plus faciles à démêler.
+
+**En masque nourrissant sur les longueurs.** Pour des pointes très sèches, mélangez deux noisettes de Gelly avec quelques gouttes d'huile végétale, jojoba ou coco. Appliquez sur cheveux essorés, des longueurs aux pointes, couvrez d'une serviette chaude et laissez poser 20 à 30 minutes. Rincez, puis faites votre shampoing. Une fois par semaine suffit.
 
 **En gel coiffant léger.** Sur cheveux humides, une petite noisette répartie du bout des doigts discipline les frisottis et aide à dessiner les boucles. Le gel sèche sans coller. Sur cheveux fins, dosez très peu : en excès, il les alourdit.
 
 **En masque de nuit sur les longueurs.** Forever propose cet usage pour les pointes sèches : appliquez sur les longueurs le soir, puis humidifiez ou rincez le lendemain matin. Protégez votre taie d'oreiller avec une serviette la première fois.
+
+| Vos cheveux | Quantité en gel coiffant, sans rinçage |
+|---|---|
+| Fins ou qui graissent vite | Une goutte sur les pointes, ou rien : préférez le masque rincé |
+| Épais ou secs | Une petite noisette sur les longueurs |
+| Bouclés ou frisés | Une noisette, répartie mèche par mèche sur cheveux mouillés |
+
+**À éviter :** trop de gel d'un coup, qui sèche en laissant les cheveux cartonnés, et le gel laissé toute la journée sur le cuir chevelu, qui alourdit les racines. Si des rougeurs, des plaques ou des démangeaisons durent, demandez l'avis d'un médecin ou d'un dermatologue avant d'appliquer un soin.
 
 Le Gelly hydrate le cheveu et le cuir chevelu, il n'agit pas sur la pousse ni sur la chute. Pour aller plus loin, lisez mon [guide de l'aloe vera pour les cheveux](/blog/aloe-vera-cheveux-cuir-chevelu-bienfaits/), et associez le Gelly au [shampoing Aloe Jojoba](/produits/forever-shampoing-aloe-jojoba/) pour une routine complète.
 
