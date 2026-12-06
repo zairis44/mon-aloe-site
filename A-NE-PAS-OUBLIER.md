@@ -1,5 +1,13 @@
 # Esprit Aloé — À ne pas oublier
-*Mise à jour : 1er décembre 2026 (lot BA, bilan anticipé, dégel, analyse Semrush)*
+*Mise à jour : 6 décembre 2026 (lot BB, FAQ My Forever, fiche Propolis Crème)*
+
+## Lot BB du 6 décembre 2026 — FAQ « My Forever », fiche Aloe Propolis Crème
+
+- **Point GSC** (collecte du 05/12, données au 03/12) : 28 j = 66 clics (+230 %), 4 308 impressions (+113 %). **105/116 pages indexées** (96 au 28/11). Restent non indexées : Propolis Crème, Freedom (article), Mango, 4-pack, Argi+, Mini Argi, Bright Toothgel, Lite Ultra vanille, Marine Collagen, DX4, /recettes-c9/. Effets des changements du 01/12 pas encore lisibles (2 jours de données). Accueil : « forever living products france » 18,8 sur 7 j (▼7) juste après le changement de title, à relire au bilan du 9/12 avant toute conclusion.
+- **/commander/** : FAQ « My Forever : où se connecter à son compte Forever ? ». Vérifié sur foreverliving.fr le 06/12 : le lien « My Forever » du pied de page mène à `distrib.foreverliving.fr`, l'**espace distributeur** ; le compte client est derrière l'icône de profil (`/FR/fr/account`). La réponse distingue les deux. Cible « my forever » 1 600/mois, « myforever » 1 300.
+- **Fiche Aloe Propolis Crème** (explorée non indexée depuis le 21/09) : seoTitle « Aloe Propolis Crème Forever : avis, bienfaits et utilisation » + seoDescription. Groupe de requêtes Ubersuggest (06/12) : « aloe propolis crème » 590, « crème aloe propolis » 480, « propolis crème » 480, « aloe propolis creme » 390, 4 variantes « forever » à 210, SD 13 à 17. Ajouts : « Ce qu'elle fait, ce qu'elle ne fait pas » (pas de « répare / cicatrise / désinfecte », promesses lues chez aloeprevention), 4 usages, durée d'un tube (estimation ~3 mois mains seules, ~0,30 €/j), conservation (PAO sur l'emballage), tableau Propolis / Gelly / Moisturizing Lotion / Soin Hydratant Intense, 4 FAQ (rasage-épilation → Gelly, eczéma-peau atopique → médecin, durée du tube, sous le maquillage). ~1 600 mots.
+- **Semrush : solde d'unités API à zéro le 06/12.** Ubersuggest utilisé à la place.
+- **À faire** : demandes d'indexation (Propolis Crème en premier, puis la liste ci-dessus et comment-boire-pulpe, stress/sommeil, article cheveux, /commander/). Avis personnel de Rafael sur la Propolis Crème à ajouter s'il l'utilise.
 
 ## Lot BA du 1er décembre 2026 — bilan anticipé, dégel des pages, analyse Semrush
 
