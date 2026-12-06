@@ -53,7 +53,7 @@ Vous voulez une routine du matin facile à tenir. Vous débutez avec l’aloe ve
 
 Sa neutralité de goût en fait la base idéale d’une cure. Si vous débutez avec l’aloe vera Forever, c’est le point de départ logique avant d’explorer les versions fruitées comme l’Aloe Berry Nectar ou l’Aloe Mango. Vous gardez la concentration maximale, sans arôme ajouté.
 
-Pour creuser le sujet, lisez nos guides sur [l’aloe vera et la digestion](/blog/aloe-vera-digestion-bienfaits/) et sur [l’aloe vera et les défenses naturelles](/blog/aloe-vera-systeme-immunitaire-defenses-naturelles/).
+Pour bien démarrer, tout est dans mon guide [aloe vera à boire : dose, moment et conseils](/blog/comment-boire-pulpe-aloe-vera/). Pour creuser le sujet, lisez nos guides sur [l’aloe vera et la digestion](/blog/aloe-vera-digestion-bienfaits/) et sur [l’aloe vera et les défenses naturelles](/blog/aloe-vera-systeme-immunitaire-defenses-naturelles/).
 
 ## Une question avant de vous lancer ?
 

@@ -45,7 +45,7 @@ Vous débutez avec l'aloe vera et cherchez une saveur agréable pour vous y mett
 
 ## Comment la consommer
 
-60 à 90 ml par jour, de préférence le matin. Secouez avant de servir, et gardez la brique au frais une fois ouverte.
+60 à 90 ml par jour, de préférence le matin. Secouez avant de servir, et gardez la brique au frais une fois ouverte. Le reste du mode d'emploi est dans mon guide de l'[aloe vera à boire](/blog/comment-boire-pulpe-aloe-vera/).
 
 Pour en savoir plus, lisez nos guides sur [l'aloe vera et la digestion](/blog/aloe-vera-digestion-bienfaits/) et sur [l'aloe vera et les défenses naturelles](/blog/aloe-vera-systeme-immunitaire-defenses-naturelles/).
 

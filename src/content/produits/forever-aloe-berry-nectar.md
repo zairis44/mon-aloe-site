@@ -45,7 +45,7 @@ Vous voulez une routine aloe vera sans boire du gel nature tous les matins, ou u
 
 ## Comment l'intégrer
 
-60 à 90 ml par jour, le matin ou autour des repas, purs ou allongés d'eau. Vous pouvez aussi l'alterner avec le Forever Aloe Vera Gel pour varier les saveurs.
+60 à 90 ml par jour, le matin ou autour des repas, purs ou allongés d'eau. Vous pouvez aussi l'alterner avec le Forever Aloe Vera Gel pour varier les saveurs. Dose, moment, durée : je réponds à tout dans mon guide de l'[aloe vera à boire](/blog/comment-boire-pulpe-aloe-vera/).
 
 Pour en savoir plus, lisez nos guides sur [l'aloe vera et la digestion](/blog/aloe-vera-digestion-bienfaits/) et sur [l'aloe vera et les défenses naturelles](/blog/aloe-vera-systeme-immunitaire-defenses-naturelles/).
 

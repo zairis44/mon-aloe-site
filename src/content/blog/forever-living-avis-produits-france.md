@@ -127,7 +127,7 @@ C'est exactement pour cette raison que j'ai choisi de documenter ma dernière cu
 
 Si vous n'avez jamais essayé les produits Forever Living, je conseille de commencer par le Forever Aloe Vera Gel (Réf. 815) pendant 4 à 6 semaines. C'est le produit de base, le moins cher de la gamme boissons, et celui dont les effets sur la digestion sont les plus documentés.
 
-Le **[Forever Aloe Vera Gel](/produits/forever-pulpe-daloe-vera/)** est le point de départ idéal : 37,29 €, 99,7 % de gel pur, sans conservateur artificiel. Une bouteille dure environ 2 semaines à 60 ml par jour. Deux bouteilles vous permettent d'évaluer honnêtement si les produits vous conviennent.
+Le **[Forever Aloe Vera Gel](/produits/forever-pulpe-daloe-vera/)** est le point de départ idéal : 37,29 €, 99,7 % de gel pur, sans conservateur artificiel. Une bouteille dure environ 2 semaines à 60 ml par jour (dose, moment et conseils dans mon guide de l'[aloe vera à boire](/blog/comment-boire-pulpe-aloe-vera/)). Deux bouteilles vous permettent d'évaluer honnêtement si les produits vous conviennent.
 
 Si vous souhaitez un résultat plus rapide et structuré, le **[Programme C9](/produits/programme-c9-forever-vanille-peche/)** propose une cure de 9 jours complète — tout le nécessaire est dans un coffret, avec un guide nutritionnel jour par jour.
 

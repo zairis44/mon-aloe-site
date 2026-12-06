@@ -1,5 +1,13 @@
 # Esprit Aloé — À ne pas oublier
-*Mise à jour : 6 décembre 2026 (lot BB, FAQ My Forever, fiche Propolis Crème)*
+*Mise à jour : 6 décembre 2026 (lots BB et BC)*
+
+## Lot BC du 6 décembre 2026 — article « aloe vera à boire » élargi + maillage
+
+- **Constat** : `/blog/comment-boire-pulpe-aloe-vera/` (13/11) vise déjà « aloe vera à boire » (2 400/mois, KD 15) mais n'a **aucune impression** dessus sur 28 j (GSC au 04/12). L'article était un mode d'emploi ; la requête est plus large (à quoi ça sert, lequel choisir, où acheter). Pas de nouvel article (cannibalisation).
+- **Article** : title « Aloe vera à boire : bienfaits, dose, comment le choisir et le boire », seoTitle « Aloe vera à boire : bienfaits, dose, lequel choisir », description réécrite, `updatedDate` 06/12. H2 « Quels bienfaits… » → « À quoi sert l'aloe vera à boire ? » + paragraphe perte de poids (aucune preuve, lien article minceur). Nouvelles sections : « Quel aloe vera à boire choisir ? » (4 critères : teneur en pulpe, sans aloïne/IASC, sucre, prix au litre ; liens comparatif marques et quelle boisson Forever), « Peut-on faire son aloe vera à boire soi-même ? » (DGS-DGCCRF 2018, déconseillé), « Où acheter de l'aloe vera à boire ? » (→ /commander/). 5 FAQ ajoutées (jus ou gel, meilleur, maigrir, feuille maison, où acheter), dans le frontmatter et le texte. ~1 500 → ~2 150 mots. Cibles issues des suggestions Google du 04/12.
+- **Liens entrants dans le texte** (ancre « aloe vera à boire ») : page avis Forever (48 % des clics), fiches pulpe, pêche, Berry Nectar, article danger. Script `scripts/lot-bc-aloe-vera-a-boire.py`.
+- **À faire** : redemander l'indexation de l'article (déjà demandée le 06/12 avant la modification ; quota du jour atteint). Mesure : repart du 06/12.
+
 
 ## Lot BB du 6 décembre 2026 — FAQ « My Forever », fiche Aloe Propolis Crème
 

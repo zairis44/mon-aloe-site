@@ -119,6 +119,8 @@ Un gel d'aloe vera cosmétique est conçu pour l'usage externe. Le test classiqu
 
 L'aloe vera n'est ni un poison ni un produit miracle. Le risque établi concerne le latex et les feuilles consommées sans préparation. Pour une boisson, le bon réflexe est de choisir un produit dont la fabrication est transparente, de lire l'étiquette, de commencer doucement et de demander conseil si vous êtes dans l'un des cas ci-dessus.
 
+Pour choisir une bonne pulpe et savoir combien en boire, lisez mon guide de l'[aloe vera à boire](/blog/comment-boire-pulpe-aloe-vera/).
+
 Si vous voulez voir comment je procède personnellement, ou comparer avec les retours d'autres clients, vous pouvez lire [l'article sur les avis Forever Living](/blog/forever-living-avis-produits-france/) ou découvrir [la fiche de la boisson Forever Aloe Vera Gel](/produits/forever-pulpe-daloe-vera/). Pour la question du confort digestif, j'ai aussi écrit [un guide sur l'aloe vera et la digestion](/blog/aloe-vera-digestion-bienfaits/).
 
 Une question sur votre situation ? Écrivez-moi par la [page contact](/contact/) : je vous répondrai honnêtement, y compris pour vous dire que ce produit n'est pas pour vous.
