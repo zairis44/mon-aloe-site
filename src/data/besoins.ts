@@ -48,6 +48,7 @@ export const BESOINS: Besoin[] = [
       ['forever-pulpe-daloe-vera', 'Le gel d’aloe vera nature, la référence de la gamme boissons.'],
       ['forever-aloe-berry-nectar', 'La version canneberge-pomme, plus fruitée.'],
       ['forever-aloe-vera-peche-bien-etre', 'La version pêche, pour varier les saveurs.'],
+      ['forever-pro-b-ultra', 'Une gélule de ferments lactiques par jour, 10 souches.'],
     ],
     guides: ['aloe-vera-digestion-bienfaits'],
   },

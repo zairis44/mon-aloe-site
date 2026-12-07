@@ -75,6 +75,8 @@ Le **[Forever Aloe Vera Gel](/produits/forever-pulpe-daloe-vera/)** (Réf. 815) 
 
 Le **[Forever Aloe Berry Nectar](/produits/forever-aloe-berry-nectar/)** associe l'aloe vera à la canneberge et à la pomme. Je le propose aux personnes qui trouvent le goût de la pulpe nature trop neutre : il est plus agréable à boire, et c'est ce qui permet de tenir la routine.
 
+Si vous cherchez plutôt des ferments lactiques, [Forever Pro-B Ultra](/produits/forever-pro-b-ultra/) réunit 10 souches et 10 milliards de ferments vivants par gélule, à prendre au repas, en plus de votre aloe vera du matin.
+
 ## Comment prendre l'aloe vera pour la digestion
 
 Voici la façon de faire que je conseille :

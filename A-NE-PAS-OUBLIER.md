@@ -3,6 +3,15 @@
 
 
 
+## Fiche Forever Pro-B Ultra — 7 décembre 2026 (soir, choix de Rafael)
+
+- **Nouvelle fiche** `/produits/forever-pro-b-ultra/` (réf. 710, 43,95 €, 30 gélules, catégorie nutrition, 60e produit). Vérifié sur foreverliving.fr le 07/12 : **remplace Forever Active Pro-B (réf. 610), dont la page n'existe plus** sur la boutique française. Concurrent : aloe-vera-pour-tous a publié sa fiche le 05/12.
+- **Allégations** : la DGCCRF accepte depuis janvier 2023 le terme « probiotique » et la formulation « participent à l'équilibre de la flore intestinale » sur les compléments qui remplissent ses conditions. La fiche l'attribue à Forever et ne promet rien d'autre (ni transit, ni peau, ni immunité). Zinc, vitamines C et D3 : **aucune allégation**, car Forever ne publie pas les quantités par gélule.
+- Contenu : 10 souches listées, vegan, sans gluten, sans chaîne du froid, 1 gélule au repas pendant 1 mois (~1,47 €/j), 5 FAQ dont « différence avec Active Pro-B », comparaison avec ImmuBlend (risque de cumul zinc et vitamines).
+- **Photo fournie par Rafael** (main + boîte et blister sur fond bleu), 1080 × 1080 WebP q75 (31 Ko).
+- **Liens entrants** : article digestion (section « Quel produit Forever choisir pour la digestion ? ») et besoin « Digestion » de /quel-produit-forever-choisir/ (`src/data/besoins.ts`).
+- **Piste** : Forever Fiber Fusion (réf. 702, 37,59 €) apparaît aussi en nouveauté sur la boutique ; à vérifier s'il remplace Forever Fiber du coffret C9.
+
 ## Vérification de la migration — faite le 7 décembre 2026 (au lieu du 8/12)
 
 - **Redirections** : les 4 anciennes URL testées mènent bien à la bonne page d'espritaloe.fr (Forever Therm vérifiée dans le navigateur, arrivée sur `/produits/forever-therm/`). DNS : `monaloeverabienetre.fr` (216.198.79.1) et `www` (CNAME vercel-dns) pointent sur Vercel. `vercel.json` : 161 règles, toutes `permanent: true` (308).
