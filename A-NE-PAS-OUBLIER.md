@@ -12,6 +12,8 @@
 - **Attributs « entrée / parking accessibles en fauteuil roulant »** ajoutés par Google : conservés (confirmé par Rafael le 07/12).
 - **À faire (Rafael)** : horaires des fêtes ; photos de la fiche ; envoyer le lien d'avis Google aux clients récents ; ancienne fiche PagesJaunes « Mon Aloé Vera Bien-Etre ».
 - **Mesure** : cheveux et C9 repartent du 07/12. Indexation demandée pour les deux articles.
+- **Soir du 07/12** : contraste du pied de page corrigé (`text-aloe-400` → `text-aloe-300`, 3,4:1 → 5,4:1 ; PageSpeed accessibilité 94 → 96 avant ce correctif). Indexation demandée pour les 5 fiches restantes : 4-pack, Argi+, Mini Argi+, Bright Toothgel, Lite Ultra vanille (7 demandes au total le 07/12).
+- **Prochaines étapes site** : bilan du 9/12 (CTR « les produits forever sont-ils dangereux » et « catalogue forever 2026 », chute d'impressions de l'article visage depuis le 27/11) ; janvier : rafraîchir les articles beauté avant le pic aloe vera de février-mai ; novembre 2027 : page idées cadeaux Forever.
 
 ## Lot BC du 6 décembre 2026 — article « aloe vera à boire » élargi + maillage
 
