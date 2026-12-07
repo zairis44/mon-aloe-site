@@ -39,7 +39,7 @@ articlesLies:
   - slug: "aloe-vera-peau-beaute-bienfaits-forever"
     titre: "Aloe vera pour la peau : bienfaits et soins naturels"
   - slug: "aloe-vera-cheveux-cuir-chevelu-bienfaits"
-    titre: "Aloe vera cheveux : bienfaits et soins naturels"
+    titre: "Aloe vera cheveux : masque et mode d'emploi"
   - slug: "aloe-vera-sport-recuperation-musculaire"
     titre: "Aloe vera et sport : quelle place dans la récupération ?"
 draft: false
@@ -55,7 +55,7 @@ Je conseille ce tube depuis que je suis distributeur Forever, en 2016, et il fai
 
 En été, rangez le tube au réfrigérateur. Le soir, étalez une couche généreuse sur les épaules, le nez et le haut du dos, sans frotter. Vous sentez la fraîcheur du gel froid dès l'application, et la peau tiraille moins.
 
-Le Gelly hydrate la peau après l'exposition. Il ne la protège pas du soleil et ne remplace pas votre crème solaire. En cas de cloques, de fièvre, de coup de soleil étendu ou chez un jeune enfant, demandez l'avis d'un pharmacien ou d'un médecin.
+Le Gelly hydrate la peau après l'exposition. Il ne la protège pas du soleil et ne remplace pas votre crème solaire. En cas de cloques, de fièvre, de coup de soleil étendu ou chez un jeune enfant, demandez l'avis d'un pharmacien ou d'un médecin. Les premiers gestes sont détaillés dans [aloe vera et coup de soleil](/blog/aloe-vera-coup-de-soleil/).
 
 ### 2. Après le rasage ou l'épilation
 
@@ -71,7 +71,7 @@ Un gonflement important, une piqûre de guêpe chez une personne allergique ou u
 
 ### 4. En base hydratante sous votre crème
 
-Le matin, après le nettoyage, appliquez une fine couche sur le visage et le cou. Laissez pénétrer une minute, puis passez votre crème de jour ou votre protection solaire. Sur une peau mixte à grasse, le Gelly peut suffire seul.
+Le matin, après le nettoyage, appliquez une fine couche sur le visage et le cou. Laissez pénétrer une minute, puis passez votre crème de jour ou votre protection solaire. Sur une peau mixte à grasse, le Gelly peut suffire seul. La routine complète selon votre peau est dans [l'aloe vera sur le visage](/blog/aloe-vera-visage/).
 
 Pour construire une routine complète matin et soir selon votre type de peau, consultez notre [guide de l'aloe vera pour la peau](/blog/aloe-vera-peau-beaute-bienfaits-forever/).
 
@@ -83,7 +83,7 @@ Après une journée au vent, au froid ou sur les pistes, étalez une couche épa
 
 Après le jardinage, le bricolage ou une journée d'hiver, massez une petite quantité sur les mains et les cuticules. Le soir, insistez sur les coudes, les genoux et les talons.
 
-Sur une peau très sèche, le gel seul ne suffit pas toujours. Appliquez le Gelly en premier, puis la [crème Aloe Propolis](/produits/forever-aloe-propolis-creme/) par-dessus : sa texture plus riche garde l'hydratation en place pendant la nuit.
+Sur une peau très sèche, le gel seul ne suffit pas toujours. Appliquez le Gelly en premier, puis la [crème Aloe Propolis](/produits/forever-aloe-propolis-creme/) par-dessus : sa texture plus riche garde l'hydratation en place pendant la nuit. Pour comparer les textures, voyez mon [comparatif des crèmes à l'aloe vera](/blog/creme-aloe-vera-laquelle-choisir/).
 
 ### 7. Sur le cuir chevelu et les cheveux
 

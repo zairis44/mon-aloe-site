@@ -18,7 +18,7 @@ EDITS = {
     # /produits/ : première ancre descriptive (pos. 24-25 sur « forever aloe vera »).
     B / "forever-living-avis-produits-france.md": [
         (
-            "[mon avis détaillé sur le C9](/blog/c9-forever-avis/)",
+            "[mon avis détaillé sur le C9 Forever](/blog/c9-forever-avis/)",
             "[mon avis détaillé sur la cure C9 Forever](/blog/c9-forever-avis/)",
         ),
         (
@@ -37,17 +37,7 @@ EDITS = {
             "\nPour un soin plus complet, le [Masque-Gel de Nuit](/produits/forever-masque-gel-de-nuit/) se garde toute la nuit, 2 à 3 soirs par semaine, et l'[Aloe Scrub](/produits/forever-aloe-scrub/) apporte un gommage doux une à deux fois par semaine.\n\n## Les erreurs à éviter\n",
         ),
     ],
-    # Cheveux → shampoing (produit phare de Rafael, absent de l'article) et huile capillaire
-    B / "aloe-vera-cheveux-cuir-chevelu-bienfaits.md": [
-        (
-            "Une option douce si les shampoings classiques vous irritent le cuir chevelu.",
-            "Une option douce si les shampoings classiques vous irritent le cuir chevelu. Au quotidien, le plus simple reste le [Shampoing Aloe-Jojoba](/produits/forever-shampoing-aloe-jojoba/), avec l'aloe vera en premier ingrédient, suivi de son [après-shampoing](/produits/forever-apres-shampoing-aloe-jojoba/).",
-        ),
-        (
-            "Laissez poser 30 minutes sous une serviette chaude.",
-            "Laissez poser 30 minutes sous une serviette chaude. Entre deux masques, quelques gouttes d'[Huile Capillaire Nourrissante](/produits/forever-huile-capillaire-nourrissante/) sur les pointes, sans rinçage.",
-        ),
-    ],
+    # (Bloc cheveux retiré le 07/12 : shampoing, après-shampoing et huile déjà liés par la refonte du lot BD.)
     # Immunité → ImmuBlend, Absorbent-C ; stress/sommeil (0 lien dans le texte)
     B / "aloe-vera-systeme-immunitaire-defenses-naturelles.md": [
         (

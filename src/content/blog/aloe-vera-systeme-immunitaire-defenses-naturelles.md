@@ -51,7 +51,7 @@ L'intérêt d'une cure tient aussi à la régularité : un geste simple, chaque 
 
 ### Ce que l'aloe vera n'apporte pas
 
-On lit souvent que l'aloe vera apporte du zinc ou des vitamines B en quantité utile. La pulpe en contient, mais en très petites quantités : ce n'est pas une source à compter. Si vous cherchez ces nutriments, l'alimentation (viande, poisson, œufs, légumineuses, céréales complètes) reste la base.
+On lit souvent que l'aloe vera apporte du zinc ou des vitamines B en quantité utile. La pulpe en contient, mais en très petites quantités : ce n'est pas une source à compter. Si vous cherchez ces nutriments, l'alimentation (viande, poisson, œufs, légumineuses, céréales complètes) reste la base. Si vous voulez un complément ciblé, [Forever ImmuBlend](/produits/forever-immublend/) associe vitamine C, vitamine D3 et zinc, et [Absorbent-C](/produits/forever-absorbent-c/) apporte de la vitamine C à croquer : demandez conseil avant de les cumuler avec une autre formule vitaminée.
 
 ## Les produits Forever recommandés
 
@@ -73,7 +73,7 @@ Vous pouvez aussi intégrer l'aloe vera à votre rituel du matin toute l'année,
 
 ## L'immunité, une affaire globale
 
-Les piliers qui comptent vraiment sont connus : un **sommeil suffisant** (7 à 8 heures par nuit), une **alimentation riche en légumes et en fruits**, une **activité physique modérée et régulière**, une **gestion du stress**, et le suivi des **vaccinations recommandées**. L'aloe vera peut accompagner cette hygiène de vie, il ne la remplace pas.
+Les piliers qui comptent vraiment sont connus : un **sommeil suffisant** (7 à 8 heures par nuit), une **alimentation riche en légumes et en fruits**, une **activité physique modérée et régulière**, une **gestion du stress** (voir [aloe vera, stress et sommeil](/blog/aloe-vera-stress-sommeil-naturel/)), et le suivi des **vaccinations recommandées**. L'aloe vera peut accompagner cette hygiène de vie, il ne la remplace pas.
 
 ## Ce que disent les sources officielles
 

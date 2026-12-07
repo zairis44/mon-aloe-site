@@ -72,11 +72,13 @@ Pour les bienfaits de l'aloe vera sur la peau en général, et ce qu'en disent l
 
 1. **Nettoyer.** Un nettoyant doux, sans savon décapant. Le [Logic Gel Nettoyant](/produits/forever-logic-aloe-gel-nettoyant/), sans parfum, contient de l'aloe vera.
 2. **Hydrater.** Une couche fine de gel d'aloe vera, du centre du visage vers l'extérieur, en évitant les yeux. Laissez pénétrer une à deux minutes.
-3. **Compléter.** Le matin, votre crème de jour et une protection solaire si vous sortez. Le soir, une crème plus riche si votre peau est sèche.
+3. **Compléter.** Le matin, votre crème de jour et une protection solaire si vous sortez. Le soir, une crème plus riche si votre peau est sèche. Pour aller plus loin, deux sérums de la gamme se posent avant la crème : le [sérum vitamine C](/produits/forever-vitamin-c/) le matin, le [sérum au bakuchiol](/produits/forever-bakuchiol/) le soir (il contient aussi un rétinoïde : prudence pendant la grossesse). Pour choisir, lisez [bakuchiol ou rétinol](/blog/bakuchiol-ou-retinol/).
 
 ## En masque express
 
 Une fois par semaine, ou après une journée au vent ou au soleil, appliquez une couche épaisse de gel sur le visage propre. Laissez poser 10 à 15 minutes, puis retirez l'excédent avec un coton humide. Gardez le tube au réfrigérateur pour un effet plus frais. Je donne les quantités pour ce masque et sept autres usages dans [les 8 façons d'utiliser l'Aloe Vera Gelly](/blog/aloe-vera-gelly-utilisation/).
+
+Pour un soin plus complet, le [Masque-Gel de Nuit](/produits/forever-masque-gel-de-nuit/) se garde toute la nuit, 2 à 3 soirs par semaine, et l'[Aloe Scrub](/produits/forever-aloe-scrub/) apporte un gommage doux une à deux fois par semaine.
 
 ## Les erreurs à éviter
 

@@ -17,7 +17,7 @@ featured: true
 disponible: true
 faq:
   - question: "C'est quoi, le programme C9 ?"
-    reponse: "Une cure de 9 jours qui combine gel d'aloe vera, shakes protéinés, compléments ciblés, un plan alimentaire et un guide d'exercices. L'idée n'est pas de vous affamer mais de relancer votre digestion, d'alléger l'organisme et de vous remettre en mouvement, pour repartir sur de meilleures habitudes."
+    reponse: "Une cure de 9 jours qui combine gel d'aloe vera, shakes protéinés, compléments ciblés, un plan alimentaire et un guide d'exercices. L'idée n'est pas de vous affamer : vous allégez votre alimentation pendant 9 jours, le gel d'aloe vera aide à soutenir la digestion, et vous vous remettez en mouvement pour repartir sur de meilleures habitudes."
   - question: "Est-ce que je vais perdre du poids ?"
     reponse: "Le C9 encadre votre alimentation pendant 9 jours, avec un objectif de perte de poids. Je ne vous promets pas de chiffre : les résultats varient d'une personne à l'autre et tiennent surtout à ce que vous gardez ensuite. Mes propres mesures, sur ma dixième cure, sont dans mon journal C9. Pour prolonger la démarche, certains enchaînent ensuite sur le programme F15."
   - question: "Je débute totalement, c'est jouable ?"

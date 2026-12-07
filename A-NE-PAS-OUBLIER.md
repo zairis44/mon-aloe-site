@@ -1,6 +1,36 @@
 # Esprit Aloé — À ne pas oublier
-*Mise à jour : 7 décembre 2026 (lot BD)*
+*Mise à jour : 7 décembre 2026 (lot BD + bilan de mesure avancé au 07/12)*
 
+
+
+## Bilan de la fenêtre de mesure — fait le 7 décembre 2026 (au lieu du 9/12, demande de Rafael)
+
+Données GSC jusqu'au 05/12. Comparaison 21 jours avant le changement / 21 derniers jours (fenêtre plus courte quand le changement est récent).
+
+| Page (date du changement) | Avant | Après | Verdict |
+|---|---|---|---|
+| Site entier (14/11) | 15 clics, 1 576 impr., pos. 13,5 | 56 clics, 4 249 impr., pos. 17,4 | ×3,7 clics, ×2,7 impr. (la position moyenne baisse avec les nouvelles requêtes) |
+| Avis Forever (14/11) | 13 cl, 802 impr., pos. 7,5 | 18 cl, 916 impr., pos. 7,5 | ✅ garder |
+| Article danger (14/11) | 0 cl, 9 impr., pos. 70 | 3 cl, 378 impr., pos. 23,6 | ✅ décollage net |
+| Stress/sommeil (13/11) | 0 impr. | 2 cl, 89 impr., pos. 9,4 | ✅ |
+| /produits/ (15/11) | 49 impr., pos. 55 | 87 impr., pos. 33,8 | ✅ progresse, 0 clic |
+| Fiche Freedom (20/11, 16 j) | 46 impr., pos. 17,7 | 2 cl, 83 impr., pos. 13,4 | ✅ |
+| Code promo (20/11, 16 j) | 0 impr. | 102 impr., pos. 6,3 | ✅ visible, 0 clic |
+| Accueil (13/11) | 1 cl, 232 impr., pos. 18,3 | 3 cl, 224 impr., pos. 19,5 | ➖ stable ; « forever living products france » 17,3 → 15,0 après le title du 01/12 (trop peu d'affichages pour conclure) |
+| Avis C9 (14/11) | 1 impr. | 1 cl, 22 impr., pos. 31,4 | ⚠️ toujours faible |
+| Article Freedom (15/11) | 0 | 0 | ⚠️ non indexé (exploré non indexé depuis juin) |
+| Catalogue (01/12, 5 j) | 4 cl, 167 impr., pos. 7,7 | 3 cl, 67 impr., pos. 9,4 | ➖ trop tôt (5 jours) |
+
+- **Lot R** (« les produits forever sont-ils dangereux ») : pos. 5,7 → 4,5 après le 01/12, clics stables (1 sur chaque période). Sur 28 j, l'article danger fait 2 clics (pos. 5,1) et la page avis 1 clic (pos. 7,3). **Pas de baisse : on garde.**
+- **« cure c9 forever avis »** : la page avis sort en pos. 3,5-3,7 ; `c9-forever-avis` reste vers la pos. 59. On ne force pas la requête vers l'avis C9 (risque de perdre la pos. 3) : seule l'ancre est rendue explicite (lot AV).
+- **« forever »** : la page Loire-Atlantique sort en pos. 3,1 (62 impr. sur 28 j), 2,4 sur les derniers jours.
+- **Article visage** : ~35 impr./jour en pos. 35-40 du 21 au 26/11, puis plus rien. Sortie classique de la « lune de miel » d'un article neuf, pas de problème technique (indexé). Réponse : liens entrants du lot AV (peau, Gelly).
+- **Appliqué le 07/12 (commit suivant)** :
+  - **Lot AV lancé** (`scripts/lot-av-maillage-apres-bilan.py`) : avis Forever (ancre « cure C9 Forever » + lien /produits/), visage (→ sérums vitamine C et bakuchiol, article bakuchiol, Masque-Gel de Nuit, Aloe Scrub), immunité (→ ImmuBlend, Absorbent-C, stress/sommeil), peau (→ coup de soleil, visage), Gelly 8 usages (→ coup de soleil, visage, comparatif des crèmes). Le bloc cheveux du script a été retiré (déjà couvert par le lot BD).
+  - FAQ de la fiche C9 : « relancer votre digestion, alléger l'organisme » → « le gel d'aloe vera aide à soutenir la digestion ».
+  - Article Gelly : harmonisation rinçage/sans rinçage déjà correcte ; titre du lien vers l'article cheveux mis à jour.
+- **Bilan programmé du 9/12 désactivé** (fait ici). La vérification de migration du 8/12 reste programmée.
+- **Restent à décider par Rafael** : H1 de l'accueil (aujourd'hui « L'aloe vera qui vous fait du bien », proposition : y mettre « Forever Living France ») et bloc vers /commander/ ; article Freedom non indexé (enrichir ou fusionner avec la fiche Freedom).
 
 ## Lot BD du 7 décembre 2026 — audit des 10 outils, cheveux, C9 janvier, technique
 

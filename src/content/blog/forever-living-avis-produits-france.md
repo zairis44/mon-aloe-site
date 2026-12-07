@@ -79,7 +79,7 @@ Ce n'est pas une marque récente qui teste le marché. C'est une entreprise qui 
 
 La première question à se poser avec n'importe quel produit à base d'aloe vera : quelle est la concentration réelle en gel ?
 
-Beaucoup de marques vendent des boissons "à l'aloe vera" qui contiennent en réalité 5 à 15 % de gel, le reste étant de l'eau, du sucre et des arômes. Forever Living est l'un des rares fabricants à utiliser la pulpe intérieure de la feuille (sans l'écorce qui contient l'aloïne) à des concentrations allant de 90 à 99,7 % selon les produits.
+Beaucoup de marques vendent des boissons "à l'aloe vera" qui contiennent en réalité 5 à 15 % de gel, le reste étant de l'eau, du sucre et des arômes. Forever Living est l'un des rares fabricants à utiliser la pulpe intérieure de la feuille (sans l'écorce qui contient l'aloïne) à des concentrations allant de 90 à 99,7 % selon les produits. Vous pouvez comparer les teneurs sur [la gamme de produits Forever Aloe Vera](/produits/).
 
 ### La certification IASC — la référence mondiale
 
@@ -101,7 +101,7 @@ Depuis 2016, en distribuant Forever en Loire-Atlantique, j'ai accompagné des di
 
 **L'énergie** revient souvent en deuxième position, en particulier chez les utilisateurs du [Forever ARGI+](/produits/forever-argi-pls/). Ses vitamines B6 et B12 contribuent à réduire la fatigue : c'est l'un des rares effets que la réglementation permet d'affirmer.
 
-**Le programme C9** génère les avis les plus enthousiastes. Ce que les participants soulignent le plus, c'est la sensation de légèreté et l'envie de garder de meilleures habitudes après les 9 jours. Le côté « programme clé en main » est apprécié. Je ne promets aucun chiffre de perte de poids : les miens, mesurés sur ma dixième cure, sont publiés dans [mon avis détaillé sur le C9 Forever](/blog/c9-forever-avis/), et ils ne valent que pour moi.
+**Le programme C9** génère les avis les plus enthousiastes. Ce que les participants soulignent le plus, c'est la sensation de légèreté et l'envie de garder de meilleures habitudes après les 9 jours. Le côté « programme clé en main » est apprécié. Je ne promets aucun chiffre de perte de poids : les miens, mesurés sur ma dixième cure, sont publiés dans [mon avis détaillé sur la cure C9 Forever](/blog/c9-forever-avis/), et ils ne valent que pour moi.
 
 **La peau** revient aussi dans les retours, après 4 à 6 semaines de consommation. Les clients décrivent une peau plus confortable. C'est un ressenti, pas un effet démontré : je le cite parce qu'il revient souvent, pas comme une promesse. Côté soins, les gels et shampoings à l'aloe vera s'utilisent aussi sur le cuir chevelu et les longueurs : le mode d'emploi est dans mon guide de l'[aloe vera sur les cheveux](/blog/aloe-vera-cheveux-cuir-chevelu-bienfaits/).
 

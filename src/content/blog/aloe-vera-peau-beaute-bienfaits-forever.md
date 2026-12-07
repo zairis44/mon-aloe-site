@@ -59,7 +59,7 @@ Après le soleil, l'épilation ou le rasage, la fraîcheur du gel apporte une se
 
 ### Après le soleil et sur une peau qui tiraille
 
-Le gel d'aloe vera est apprécié pour sa texture fraîche et hydratante, appliquée sur une peau qui tiraille ou après une exposition au soleil. Il ne soigne pas les plaies ni les brûlures : en cas de blessure, de brûlure sérieuse ou de cicatrice, demandez conseil à un professionnel de santé.
+Le gel d'aloe vera est apprécié pour sa texture fraîche et hydratante, appliquée sur une peau qui tiraille ou après une exposition au soleil. Il ne soigne pas les plaies ni les brûlures : en cas de blessure, de brûlure sérieuse ou de cicatrice, demandez conseil à un professionnel de santé. Les bons gestes après un coup de soleil sont détaillés dans [aloe vera et coup de soleil](/blog/aloe-vera-coup-de-soleil/).
 
 ### Et l'anti-âge ?
 
@@ -91,7 +91,7 @@ Le **[Aloe Liquid Soap](/produits/forever-aloe-liquid-soap/)** est un savon liqu
 
 Une routine régulière vaut mieux qu'un usage ponctuel :
 
-**Le matin** : appliquez le Aloe Vera Gelly sur le visage après le nettoyage, avant votre crème de jour ou votre SPF. Sa légèreté en fait une bonne base sous vos soins suivants.
+**Le matin** : appliquez le Aloe Vera Gelly sur le visage après le nettoyage, avant votre crème de jour ou votre SPF. Sa légèreté en fait une bonne base sous vos soins suivants. Le détail selon votre type de peau est dans [l'aloe vera sur le visage](/blog/aloe-vera-visage/).
 
 **Le soir** : utilisez la Aloe Propolis Crème sur les zones sèches ou sensibles. C'est le moment où l'on a le temps d'appliquer une texture plus riche, qui travaille pendant la nuit sans briller.
 
