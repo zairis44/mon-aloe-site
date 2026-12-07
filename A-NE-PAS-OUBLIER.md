@@ -9,7 +9,8 @@
 - **Guide C9 version janvier** (`programme-c9-forever-guide-cure-detox-9-jours`) : Trends montre le pic annuel « cure detox » fin déc. / début janv. Ajouts : comment le prendre, section « Faire un C9 en janvier » (démarrage conseillé le lundi 11/01/2027), tableau avant/après de la 10e cure, 5 FAQ. Retirés : « 2 à 5 kg perdus en moyenne » et « perdre du poids sans médicaments » (aucun chiffre promis), « deux saveurs » → six versions. Lien depuis la FAQ de l'accueil.
 - **Technique** : `shippingDetails` sur les offres produit (relais 3,90 € / offert dès 50 €, 2-3 j ; Chronopost 13 €, 1 j). `returnFees` corrigé : `FreeReturn` → `ReturnFeesCustomerResponsibility` (CGV art. 8.2 : retour à vos frais). BreadcrumbList ajouté aux articles de blog. `<main id="contenu">` sur 23 pages (accessibilité). 51 images > 1200 px ramenées à 1200 px WebP q75 (8 Mo → 2,2 Mo ; hero 824 Ko → 67 Ko). 3 titles raccourcis (Gelly, distributeur fiable, code promo) ; title de la page avis laissé tel quel.
 - **Fiche Google** : lien Instagram remplacé par Google (foreverfrancehq) corrigé vers @esprit.aloe (en attente de validation Google). Service ajouté : « Essai des produits à domicile en Loire-Atlantique ».
-- **À faire (Rafael)** : confirmer ou retirer les attributs « entrée / parking accessibles en fauteuil roulant » ajoutés par Google ; horaires des fêtes ; photos de la fiche ; envoyer le lien d'avis Google aux clients récents ; ancienne fiche PagesJaunes « Mon Aloé Vera Bien-Etre ».
+- **Attributs « entrée / parking accessibles en fauteuil roulant »** ajoutés par Google : conservés (confirmé par Rafael le 07/12).
+- **À faire (Rafael)** : horaires des fêtes ; photos de la fiche ; envoyer le lien d'avis Google aux clients récents ; ancienne fiche PagesJaunes « Mon Aloé Vera Bien-Etre ».
 - **Mesure** : cheveux et C9 repartent du 07/12. Indexation demandée pour les deux articles.
 
 ## Lot BC du 6 décembre 2026 — article « aloe vera à boire » élargi + maillage
