@@ -13,7 +13,7 @@ produits:
 produitsIntro: "Le produit Forever qui en contient :"
 articlesLies:
   - slug: "forever-freedom-aloe-vera-articulations-mobilite"
-    titre: "Forever Freedom : pour qui, comment l'utiliser ?"
+    titre: "Glucosamine, chondroïtine, MSM : comment choisir un complément ?"
 sources:
   - titre: "EFSA, avis sur la glucosamine seule ou avec la chondroïtine et les articulations, EFSA Journal 2009;7(9):1264"
     url: "https://efsa.europa.eu/en/efsajournal/pub/1264"

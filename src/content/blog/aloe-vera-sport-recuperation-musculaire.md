@@ -29,7 +29,7 @@ articlesLies:
   - slug: "aloe-vera-gelly-utilisation"
     titre: "Aloe Vera Gelly : 8 usages au quotidien"
   - slug: "forever-freedom-aloe-vera-articulations-mobilite"
-    titre: "Forever Freedom : soin articulaire aloe vera"
+    titre: "Glucosamine, chondroïtine, MSM : comment choisir"
   - slug: "aloe-vera-stress-sommeil-naturel"
     titre: "Aloe vera et stress : sérénité et sommeil"
   - slug: "perdre-du-poids-naturellement-forever-programmes-minceur"

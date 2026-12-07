@@ -17,7 +17,7 @@ articlesLies:
   - slug: "aloe-vera-sport-recuperation-musculaire"
     titre: "Aloe vera et sport : quelle place dans la récupération musculaire ?"
   - slug: "forever-freedom-aloe-vera-articulations-mobilite"
-    titre: "Forever Freedom : pour qui, comment l'utiliser ?"
+    titre: "Glucosamine, chondroïtine, MSM : comment choisir un complément ?"
 sources:
   - titre: "Butawan, Benjamin et Bloomer, « Methylsulfonylmethane: applications and safety of a novel dietary supplement », Nutrients, 2017"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5372953/"

@@ -30,7 +30,9 @@ Données GSC jusqu'au 05/12. Comparaison 21 jours avant le changement / 21 derni
   - FAQ de la fiche C9 : « relancer votre digestion, alléger l'organisme » → « le gel d'aloe vera aide à soutenir la digestion ».
   - Article Gelly : harmonisation rinçage/sans rinçage déjà correcte ; titre du lien vers l'article cheveux mis à jour.
 - **Bilan programmé du 9/12 désactivé** (fait ici). La vérification de migration du 8/12 reste programmée.
-- **Restent à décider par Rafael** : H1 de l'accueil (aujourd'hui « L'aloe vera qui vous fait du bien », proposition : y mettre « Forever Living France ») et bloc vers /commander/ ; article Freedom non indexé (enrichir ou fusionner avec la fiche Freedom).
+- **Décisions de Rafael (07/12, 21 h) appliquées** :
+  - **Accueil** : H1 « Forever Living Products France » + sous-titre « l'aloe vera qui vous fait du bien » ; badge « Distributeur indépendant depuis 2016 » ; phrase sous les boutons vers /commander/ (ancre « commander Forever en ligne », code MYFOREVER) ; FAQ « Comment commander » renvoie au pas-à-pas /commander/ (texte et schéma). **Mesure de l'accueil : repart du 07/12.**
+  - **Article Freedom enrichi** (choix « enrichir » plutôt que fusionner) : repositionné sur l'intention générique « glucosamine chondroïtine msm » (KP 100–1k) / « complément articulation » (KP 100–1k), les requêtes de marque Freedom restant à la fiche. H1 « Glucosamine, chondroïtine, MSM : comment choisir un complément pour les articulations ? », seoTitle « Glucosamine chondroïtine MSM : comment choisir ». Sections : ce que dit l'EFSA, lire une étiquette (5 points), tableau gélules / boisson (prix par jour honnête), où se place Freedom (pour qui / pas pour qui), précautions, 5 FAQ, sources EFSA ajoutées. Slug inchangé. Libellés des liens mis à jour (fiche Freedom, glossaire glucosamine et MSM, article sport). Indexation demandée.
 
 ## Lot BD du 7 décembre 2026 — audit des 10 outils, cheveux, C9 janvier, technique
 

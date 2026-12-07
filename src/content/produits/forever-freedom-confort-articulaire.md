@@ -51,7 +51,7 @@ Vous reprenez le sport, vous pratiquez régulièrement, ou votre métier vous fa
 
 Deux prises de 45 ml par jour, matin et soir, pur ou allongé d'eau.
 
-Pour creuser le sujet, lisez notre article sur [Forever Freedom et la mobilité](/blog/forever-freedom-aloe-vera-articulations-mobilite/) et celui sur [l'aloe vera et le sport](/blog/aloe-vera-sport-recuperation-musculaire/).
+Pour creuser le sujet, lisez mon guide pour [choisir un complément glucosamine, chondroïtine, MSM](/blog/forever-freedom-aloe-vera-articulations-mobilite/) et celui sur [l'aloe vera et le sport](/blog/aloe-vera-sport-recuperation-musculaire/).
 
 ## Une question sur votre situation ?
 
