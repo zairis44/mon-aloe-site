@@ -3,6 +3,13 @@
 
 
 
+## Vérification de la migration — faite le 7 décembre 2026 (au lieu du 8/12)
+
+- **Redirections** : les 4 anciennes URL testées mènent bien à la bonne page d'espritaloe.fr (Forever Therm vérifiée dans le navigateur, arrivée sur `/produits/forever-therm/`). DNS : `monaloeverabienetre.fr` (216.198.79.1) et `www` (CNAME vercel-dns) pointent sur Vercel. `vercel.json` : 161 règles, toutes `permanent: true` (308).
+- **À confirmer par Rafael** : WebFetch a signalé un code 302 (sans barre finale) sur 2 URL, ce qui ne correspond pas à `vercel.json`. Probablement un artefact de l'outil ; vérifier dans le terminal : `curl -sI https://monaloeverabienetre.fr/product/forever-therm | head -3` (attendu : `HTTP/2 308`). Si c'est 302 : regarder dans Vercel → Domains si `monaloeverabienetre.fr` a une redirection de domaine en « 302 » et la passer en 308 (ou la retirer pour laisser agir `vercel.json`).
+- **Search Console** : changement d'adresse toujours « en cours » (depuis le 15/11). Ancienne propriété : 0 clic, 0 impression sur 28 jours (transfert terminé). Nouvelle propriété : 107 indexées / 20 non indexées ; les 2 erreurs 404 sont validées « Réussi », 3 « Page avec redirection » (normal), aucune nouvelle erreur liée aux anciennes URL. Inspection des 2 anciennes URL : « Google ne reconnaît pas cette URL » (déjà sorties de l'index de l'ancien domaine, rien à faire).
+- **Garder l'ancien domaine au moins jusqu'au 15/11/2027.**
+
 ## Bilan de la fenêtre de mesure — fait le 7 décembre 2026 (au lieu du 9/12, demande de Rafael)
 
 Données GSC jusqu'au 05/12. Comparaison 21 jours avant le changement / 21 derniers jours (fenêtre plus courte quand le changement est récent).
