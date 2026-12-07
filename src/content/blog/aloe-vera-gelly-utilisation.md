@@ -1,6 +1,6 @@
 ---
 title: "Aloe Vera Gelly : comment l'utiliser ? 8 usages au quotidien"
-seoTitle: "Aloe Vera Gelly : utilisation sur la peau et les cheveux"
+seoTitle: "Aloe Vera Gelly : utilisation peau et cheveux"
 description: "Soleil, rasage, piqûres, mains sèches, cheveux : 8 façons d'utiliser l'Aloe Vera Gelly Forever, la bonne quantité et les précautions à connaître."
 pubDate: 2026-11-14
 updatedDate: 2026-12-01

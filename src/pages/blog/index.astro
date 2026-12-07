@@ -19,7 +19,7 @@ const sections = SECTIONS.map((s) => ({ ...s, liste: s.articles.map((slug) => pa
   canonical="https://espritaloe.fr/blog/"
 >
   <Header />
-
+  <main id="contenu">
   <section class="bg-gradient-to-br from-aloe-50 via-cream to-sand py-20">
     <div class="mx-auto max-w-6xl px-6">
       <nav class="text-xs text-aloe-500 mb-6" aria-label="Fil d'Ariane">
@@ -198,5 +198,6 @@ const sections = SECTIONS.map((s) => ({ ...s, liste: s.articles.map((slug) => pa
     </div>
   </section>
 
+  </main>
   <Footer />
 </Layout>

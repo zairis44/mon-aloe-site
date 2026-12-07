@@ -103,7 +103,7 @@ Depuis 2016, en distribuant Forever en Loire-Atlantique, j'ai accompagné des di
 
 **Le programme C9** génère les avis les plus enthousiastes. Ce que les participants soulignent le plus, c'est la sensation de légèreté et l'envie de garder de meilleures habitudes après les 9 jours. Le côté « programme clé en main » est apprécié. Je ne promets aucun chiffre de perte de poids : les miens, mesurés sur ma dixième cure, sont publiés dans [mon avis détaillé sur le C9 Forever](/blog/c9-forever-avis/), et ils ne valent que pour moi.
 
-**La peau** revient aussi dans les retours, après 4 à 6 semaines de consommation. Les clients décrivent une peau plus confortable. C'est un ressenti, pas un effet démontré : je le cite parce qu'il revient souvent, pas comme une promesse.
+**La peau** revient aussi dans les retours, après 4 à 6 semaines de consommation. Les clients décrivent une peau plus confortable. C'est un ressenti, pas un effet démontré : je le cite parce qu'il revient souvent, pas comme une promesse. Côté soins, les gels et shampoings à l'aloe vera s'utilisent aussi sur le cuir chevelu et les longueurs : le mode d'emploi est dans mon guide de l'[aloe vera sur les cheveux](/blog/aloe-vera-cheveux-cuir-chevelu-bienfaits/).
 
 ### Les critiques récurrentes
 

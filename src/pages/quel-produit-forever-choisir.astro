@@ -48,7 +48,7 @@ const schemaBreadcrumb = {
 <Layout title={titre} description={description} canonical="https://espritaloe.fr/quel-produit-forever-choisir/">
   <script type="application/ld+json" set:html={JSON.stringify(schemaBreadcrumb)} slot="head" />
   <Header />
-
+  <main id="contenu">
   <section class="bg-gradient-to-br from-aloe-50 via-cream to-sand py-16 md:py-20">
     <div class="mx-auto max-w-6xl px-6">
       <nav class="text-xs text-aloe-500 mb-6" aria-label="Fil d'Ariane">
@@ -150,5 +150,6 @@ const schemaBreadcrumb = {
     </div>
   </section>
 
+  </main>
   <Footer />
 </Layout>

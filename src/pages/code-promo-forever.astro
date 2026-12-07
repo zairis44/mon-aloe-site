@@ -67,14 +67,14 @@ const schemaFAQ = {
 ---
 
 <Layout
-  title="Code promo Forever : −15 % pour les nouveaux clients | Esprit Aloé"
+  title="Code promo Forever : −15 % nouveaux clients | Esprit Aloé"
   description="Code promo Forever MYFOREVER : −15 % sur votre première commande dès 50 €, toute l'année, pour les nouveaux clients. Mode d'emploi et astuces pour payer moins cher."
   canonical="https://espritaloe.fr/code-promo-forever/"
 >
   <script type="application/ld+json" set:html={JSON.stringify(schemaFAQ)} slot="head" />
 
   <Header />
-
+  <main id="contenu">
   <!-- EN-TÊTE -->
   <section class="bg-gradient-to-br from-aloe-50 via-cream to-sand py-14">
     <div class="mx-auto max-w-4xl px-6">
@@ -223,6 +223,7 @@ const schemaFAQ = {
     </div>
   </section>
 
+  </main>
   <Footer />
 </Layout>
 

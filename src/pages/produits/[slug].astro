@@ -79,6 +79,26 @@ const prixMin = aVariantes ? Math.min(...variantes.map((v) => v.price)) : d.pric
 const prixUniforme = !aVariantes || variantes.every((v) => v.price === variantes[0].price);
 const prixAffiche = prixUniforme ? d.price.toFixed(2) : `dès ${prixMin.toFixed(2)}`;
 
+// Livraison Forever France (conditions officielles du 21/11/2026) :
+// point relais 3,90 € sous 50 € d'achat, offert dès 50 €, 48–72 h ; domicile Chronopost 13 €, J+1.
+const jours = (min: number, max: number) => ({ "@type": "QuantitativeValue", minValue: min, maxValue: max, unitCode: "DAY" });
+const livraison = (prix: number) => [
+  {
+    "@type": "OfferShippingDetails",
+    shippingLabel: "Point relais",
+    shippingRate: { "@type": "MonetaryAmount", value: prix >= 50 ? 0 : 3.9, currency: "EUR" },
+    shippingDestination: { "@type": "DefinedRegion", addressCountry: "FR" },
+    deliveryTime: { "@type": "ShippingDeliveryTime", handlingTime: jours(0, 0), transitTime: jours(2, 3) },
+  },
+  {
+    "@type": "OfferShippingDetails",
+    shippingLabel: "Domicile Chronopost",
+    shippingRate: { "@type": "MonetaryAmount", value: 13, currency: "EUR" },
+    shippingDestination: { "@type": "DefinedRegion", addressCountry: "FR" },
+    deliveryTime: { "@type": "ShippingDeliveryTime", handlingTime: jours(0, 0), transitTime: jours(1, 1) },
+  },
+];
+
 const schemaProduct = {
   "@context": "https://schema.org",
   "@type": "Product",
@@ -104,13 +124,15 @@ const schemaProduct = {
       "@type": "Organization",
       name: "Esprit Aloé",
     },
+    shippingDetails: livraison(d.price),
     hasMerchantReturnPolicy: {
       "@type": "MerchantReturnPolicy",
       applicableCountry: "FR",
       returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow",
       merchantReturnDays: 30,
       returnMethod: "https://schema.org/ReturnByMail",
-      returnFees: "https://schema.org/FreeReturn",
+      // Garantie Forever 30 jours (CGV art. 8.2) : retour à la charge du client
+      returnFees: "https://schema.org/ReturnFeesCustomerResponsibility",
     },
   },
   // Étoiles dans les SERP : uniquement si de vrais avis existent en frontmatter
@@ -157,7 +179,7 @@ const schemaProduit = aVariantes
         name: `${d.name.split(/\s[–—]\s/)[0]} — ${v.saveur}`,
         sku: v.reference,
         image: `${siteUrl}${v.image ?? d.image}`,
-        offers: { ...offreBase, price: v.price.toFixed(2) },
+        offers: { ...offreBase, price: v.price.toFixed(2), shippingDetails: livraison(v.price) },
       })),
       ...((schemaProduct as any).aggregateRating
         ? { aggregateRating: (schemaProduct as any).aggregateRating, review: (schemaProduct as any).review }
@@ -206,6 +228,7 @@ const seoDescription = d.seoDescription ?? d.description;
   )}
 
   <Header />
+  <main id="contenu">
   <BandeauOffre />
 
   <!-- ══════════════════════════════════════════════
@@ -560,5 +583,6 @@ const seoDescription = d.seoDescription ?? d.description;
     </div>
   </section>
 
+  </main>
   <Footer />
 </Layout>
