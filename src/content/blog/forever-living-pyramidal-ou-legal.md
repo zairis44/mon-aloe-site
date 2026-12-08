@@ -44,11 +44,7 @@ Je suis distributeur Forever en Loire-Atlantique, et je parraine des personnes q
 
 ## La réponse courte
 
-Je ne suis pas juriste, et seules les autorités peuvent qualifier juridiquement une entreprise. Voici ce qui est vérifiable :
-
-- la vente pyramidale est **interdite** en France ;
-- la vente directe (VDI, vente à domicile) est un secteur **légal et encadré** ;
-- la frontière tient à quelques critères précis, que vous pouvez contrôler **avant** de vous inscrire.
+La vente pyramidale est **interdite** en France ; la vente directe (VDI, vente à domicile) est un secteur **légal et encadré**. Ce qui sépare les deux tient à quelques critères précis, que vous pouvez contrôler **avant** de vous inscrire. Je ne suis pas juriste, et seules les autorités peuvent qualifier juridiquement une entreprise : voici donc ce qui est vérifiable.
 
 ## Ce que la loi interdit
 

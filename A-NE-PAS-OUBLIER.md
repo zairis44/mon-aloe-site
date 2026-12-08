@@ -1,5 +1,15 @@
 # Esprit Aloé — À ne pas oublier
-*Mise à jour : 7 décembre 2026 (lot BD + bilan de mesure avancé au 07/12)*
+*Mise à jour : 8 décembre 2026 (lot BE : GEO)*
+
+## Lot BE du 8 décembre 2026 — GEO (visibilité dans les réponses des IA)
+
+- **Plan GEO** : doc projet `claude/geo-plan.md` (principes, état, plan). Référence officielle Google : `claude/google-search-central-recommandations.md`.
+- **Bing Webmaster Tools → AI Performance** (3 mois) : **58 citations dans Copilot**, 12 pages, toutes depuis le 18/11. En tête : fiche Aloe Propolis Crème (16), article avis Forever (12), guide C9 (8), devenir distributeur (8). À relever chaque mois.
+- **Ubersuggest, suivi de marque IA** : 0 citation sur la seule relève (13/11, OpenAI). Les 10 prompts ont été remplacés le 08/12 par des questions où le site a une page dédiée (avis C9, comment prendre le C9, produits Forever dangereux, pyramide, avis marque, distributeur 44, devenir distributeur, commander avec code promo, crème Propolis, aloe vera à boire tous les jours).
+- **Réponse directe en tête de section** (sans changer les dates) : article sport (« Pourquoi l'aloe vera intéresse-t-il les sportifs ? »), comment boire la pulpe (« À quoi sert l'aloe vera à boire ? »), article pyramidal (« La réponse courte » : la réponse avant la précaution juridique).
+- **Non touché (mesure du 07/12)** : article Freedom/glucosamine, § « Faut-il associer glucosamine, chondroïtine et MSM ? » à ouvrir par la réponse lors de sa prochaine retouche.
+- **À vérifier (Rafael)** : Vercel → Firewall, la règle « AI Bots » doit rester désactivée.
+- **Rappel** : `npm run indexnow` après chaque déploiement (Bing alimente Copilot et la recherche ChatGPT).
 
 
 

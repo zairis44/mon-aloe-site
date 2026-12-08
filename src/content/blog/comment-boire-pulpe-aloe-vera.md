@@ -70,7 +70,7 @@ Ce guide parle de la pulpe à boire.
 
 ## À quoi sert l'aloe vera à boire ?
 
-C'est la question que tout le monde se pose, et la réponse honnête est nuancée. L'aloe vera à boire est surtout apprécié comme boisson de routine : beaucoup de personnes disent se sentir plus à l'aise sur le plan digestif avec une prise régulière. C'est un ressenti, pas un effet démontré : les études solides restent rares et ne permettent pas de promettre un résultat.
+Surtout de boisson de routine : beaucoup de personnes disent se sentir plus à l'aise sur le plan digestif avec une prise régulière. C'est un ressenti, pas un effet démontré : les études solides restent rares et ne permettent pas de promettre un résultat.
 
 Ce que la pulpe Forever apporte de façon significative, c'est de la vitamine C, dont elle est enrichie, et qui contribue à réduire la fatigue et au fonctionnement normal du système immunitaire. Pour le détail de ce que disent les études sur la digestion, lisez [Aloe vera et digestion : 5 points à connaître](/blog/aloe-vera-digestion-bienfaits/).
 

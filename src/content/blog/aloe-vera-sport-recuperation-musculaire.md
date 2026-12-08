@@ -41,7 +41,7 @@ La récupération est souvent le parent pauvre de l'entraînement. On investit d
 
 ## Pourquoi l'aloe vera intéresse-t-il les sportifs ?
 
-Un entraînement intense fatigue les muscles, sollicite les articulations et fait perdre de l'eau. La récupération repose d'abord sur trois piliers : boire, manger suffisamment (protéines et glucides) et dormir. L'aloe vera ne remplace aucun des trois. Les sportifs qui l'adoptent s'en servent comme d'une boisson de routine, facile à prendre avant ou après la séance, et choisissent certains produits de la gamme pour ce qui est ajouté à la formule : vitamines, arginine, glucosamine.
+Pour deux raisons pratiques : c'est une boisson de routine facile à prendre avant ou après la séance, et certains produits de la gamme apportent en plus des vitamines, de l'arginine ou de la glucosamine. L'aloe vera ne remplace pas pour autant les trois piliers de la récupération : boire, manger suffisamment (protéines et glucides) et dormir. Un entraînement intense fatigue les muscles, sollicite les articulations et fait perdre de l'eau : ce sont ces trois piliers qui y répondent d'abord.
 
 Ce n'est ni un produit dopant ni un médicament. Ce qui suit décrit des usages et la composition des produits, pas des effets démontrés par des études.
 
