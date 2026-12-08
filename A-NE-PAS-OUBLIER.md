@@ -9,7 +9,7 @@
 - **Réponse directe en tête de section** (sans changer les dates) : article sport (« Pourquoi l'aloe vera intéresse-t-il les sportifs ? »), comment boire la pulpe (« À quoi sert l'aloe vera à boire ? »), article pyramidal (« La réponse courte » : la réponse avant la précaution juridique).
 - **Non touché (mesure du 07/12)** : article Freedom/glucosamine, § « Faut-il associer glucosamine, chondroïtine et MSM ? » à ouvrir par la réponse lors de sa prochaine retouche.
 - **À vérifier (Rafael)** : Vercel → Firewall, la règle « AI Bots » doit rester désactivée.
-- **Rappel** : `npm run indexnow` après chaque déploiement (Bing alimente Copilot et la recherche ChatGPT).
+- **IndexNow** : rien à faire à la main, l'action GitHub `indexnow.yml` envoie les pages modifiées après chaque déploiement Production (vérifié le 08/12 : 4 URL, HTTP 200).
 
 
 
